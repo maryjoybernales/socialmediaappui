@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "130015347746",
+    "project_id": "my-socmed-project",
+    "storage_bucket": "my-socmed-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130015347746:android:0b10ce5d1f5e8a264e367b",
+        "android_client_info": {
+          "package_name": "com.example.socialmedia_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtrLijD_XgclHaGiUtl-xZQry7DJ_6sNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
